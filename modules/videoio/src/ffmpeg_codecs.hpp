@@ -78,6 +78,9 @@ typedef struct AVCodecTag {
     unsigned int tag;
 } AVCodecTag;
 
+#ifndef LIBAVCODEC_VERSION_INT
+#define LIBAVCODEC_VERSION_INT AV_VERSION_INT(61, 19, 101)
+#endif
 #if (LIBAVCODEC_VERSION_INT <= AV_VERSION_INT(54, 51, 100))
 #define AV_CODEC_ID_H264 CODEC_ID_H264
 #define AV_CODEC_ID_H263 CODEC_ID_H263
